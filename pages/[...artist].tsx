@@ -118,7 +118,11 @@ export const getStaticProps: GetStaticProps<ResultPageProps> = async ({
     artistData.status === "fulfilled" ? artistData.value.name : artistName;
   const summary = setList.status === "fulfilled" ? setList.value : undefined;
   const songs = summary ? typicalSetLength(summary) : 0;
-  const path = artistPath(artistName, artistId);
+  // /radiohead, /Radiohead and /Radiohead/<mbid> all show the same page, so
+  // they name one of them as the original.
+  const path = summary?.artist
+    ? artistPath(summary.artist.name, summary.artist.mbid)
+    : artistPath(artistName, artistId);
 
   const share: Share = {
     title: `${name} setlist: what to expect live | GigPlayList`,

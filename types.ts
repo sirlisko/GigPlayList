@@ -22,7 +22,14 @@ export interface Track {
   original?: Link;
 }
 
+export interface ArtistRef {
+  name: string;
+  mbid: string;
+}
+
 export interface SetList {
+  // As setlist.fm knows it, whatever name the page was asked for.
+  artist?: ArtistRef;
   tracks: Track[];
   from: string | null;
   to: string | null;
