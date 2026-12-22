@@ -21,8 +21,10 @@ import { typicalSetLength } from "utils/setlistView";
 import { tourName } from "utils/labels";
 import { artistPath } from "utils/artistPath";
 
-const REVALIDATE_SECONDS = 60 * 60;
-// A failed upstream call shouldn't pin an empty page for a whole hour.
+// Visitors get fresher data from the API routes once the page loads. This copy
+// is mostly for crawlers, and each refresh spends setlist.fm's daily allowance.
+const REVALIDATE_SECONDS = 24 * 60 * 60;
+// A failed upstream call shouldn't pin an empty page for a whole day.
 const RETRY_SECONDS = 60;
 
 interface Share {
@@ -91,7 +93,7 @@ const ResultPage = ({ fallback, share, related }: ResultPageProps) => {
   );
 };
 
-// Pages render on first request and refresh hourly. Visitors navigating in
+// Pages render on first request and refresh daily. Visitors navigating in
 // the app get the skeleton straight away; crawlers get the finished page, so
 // shared links carry the artist's own title and image.
 export const getStaticPaths: GetStaticPaths = async () => ({
