@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { useSearchArtistByName } from "services/searchArtist";
 import { ArtistInfo } from "types";
+import { artistPath } from "utils/artistPath";
 
 const Search = () => {
   const [searchTerm, setSearchTerm] = useState("");
@@ -79,7 +80,7 @@ const Search = () => {
     if (selectedIndex >= 0 && selectedIndex < suggestions.length) {
       handleSuggestionSelect(suggestions[selectedIndex]);
     } else if (searchTerm) {
-      goTo(`/${encodeURIComponent(searchTerm)}`);
+      goTo(artistPath(searchTerm));
     }
   };
 
@@ -94,7 +95,7 @@ const Search = () => {
     setSearchTerm(suggestion.name);
     setIsOpen(false);
     setSuggestions([]);
-    goTo(`/${encodeURIComponent(suggestion.name)}/${suggestion.id}`);
+    goTo(artistPath(suggestion.name, suggestion.id));
   };
 
   const clearSearch = () => {

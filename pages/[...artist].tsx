@@ -15,6 +15,7 @@ import { getArtistTracks } from "server/apis/spotify";
 import { getArtistSetlistSummary } from "server/artistSetlist";
 import { typicalSetLength } from "utils/setlistView";
 import { tourName } from "utils/labels";
+import { artistPath } from "utils/artistPath";
 
 const REVALIDATE_SECONDS = 60 * 60;
 // A failed upstream call shouldn't pin an empty page for a whole hour.
@@ -108,10 +109,7 @@ export const getStaticProps: GetStaticProps<ResultPageProps> = async ({
     artistData.status === "fulfilled" ? artistData.value.name : artistName;
   const summary = setList.status === "fulfilled" ? setList.value : undefined;
   const songs = summary ? typicalSetLength(summary) : 0;
-  const path = `/${[artistName, artistId]
-    .filter(Boolean)
-    .map((part) => encodeURIComponent(part as string))
-    .join("/")}`;
+  const path = artistPath(artistName, artistId);
 
   const share: Share = {
     title: `${name} setlist: what to expect live | GigPlayList`,
