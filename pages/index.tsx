@@ -1,12 +1,20 @@
 import React from "react";
+import type { GetStaticProps } from "next";
 
 import Head from "components/Head/Head";
 import Search from "components/Home/Search";
 import ExampleSheet from "components/Home/ExampleSheet";
+import ArtistLinks from "components/ArtistLinks/ArtistLinks";
 import Footer from "components/Footer/Footer";
 import Wordmark from "components/Logo/Logo";
+import { featuredArtists } from "server/artists";
+import { ArtistRef } from "types";
 
-const Home = () => {
+interface HomeProps {
+  artists: ArtistRef[];
+}
+
+const Home = ({ artists }: HomeProps) => {
   return (
     <main id="main-content" className="background">
       <Head />
@@ -29,9 +37,18 @@ const Home = () => {
         </div>
         <ExampleSheet />
       </div>
+      <ArtistLinks
+        title="Playing live lately"
+        artists={artists}
+        className="max-w-5xl"
+      />
       <Footer />
     </main>
   );
 };
+
+export const getStaticProps: GetStaticProps<HomeProps> = async () => ({
+  props: { artists: featuredArtists() },
+});
 
 export default Home;
