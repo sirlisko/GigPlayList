@@ -12,6 +12,7 @@ import { useTracks } from "services/tracks";
 import { artistDataKey, tracksKey } from "services/keys";
 import { useViewParams } from "components/Result/useViewParams";
 import { getArtistTracks } from "server/apis/spotify";
+import { isArtistNotFound } from "server/apis/setlistFm";
 import { getArtistSetlistSummary } from "server/artistSetlist";
 import { typicalSetLength } from "utils/setlistView";
 import { tourName } from "utils/labels";
@@ -94,6 +95,14 @@ export const getStaticProps: GetStaticProps<ResultPageProps> = async ({
     getArtistTracks(artistName, artistId),
     getArtistSetlistSummary(artistName, artistId),
   ]);
+
+  const hasNoSetlists =
+    setList.status === "fulfilled"
+      ? setList.value.totalSetLists === 0
+      : isArtistNotFound(setList.reason);
+  if (hasNoSetlists) {
+    return { notFound: true, revalidate: REVALIDATE_SECONDS };
+  }
 
   const fallback: Record<string, unknown> = {};
   if (artistData.status === "fulfilled") {
