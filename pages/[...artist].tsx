@@ -6,18 +6,25 @@ import { SWRConfig } from "swr";
 import Head, { SITE_URL } from "components/Head/Head";
 import Result from "components/Result/Result";
 import ResultSkeleton from "components/Result/ResultSkeleton";
+import ArtistLinks from "components/ArtistLinks/ArtistLinks";
 import Footer from "components/Footer/Footer";
 import { useArtistData } from "services/artistData";
 import { useTracks } from "services/tracks";
 import { artistDataKey, tracksKey } from "services/keys";
 import { useViewParams } from "components/Result/useViewParams";
 import { getArtistTracks } from "server/apis/spotify";
+import { isArtistNotFound } from "server/apis/setlistFm";
 import { getArtistSetlistSummary } from "server/artistSetlist";
+import { relatedArtists } from "server/artists";
+import { ArtistRef } from "types";
 import { typicalSetLength } from "utils/setlistView";
 import { tourName } from "utils/labels";
+import { artistPath } from "utils/artistPath";
 
-const REVALIDATE_SECONDS = 60 * 60;
-// A failed upstream call shouldn't pin an empty page for a whole hour.
+// Visitors get fresher data from the API routes once the page loads. This copy
+// is mostly for crawlers, and each refresh spends setlist.fm's daily allowance.
+const REVALIDATE_SECONDS = 24 * 60 * 60;
+// A failed upstream call shouldn't pin an empty page for a whole day.
 const RETRY_SECONDS = 60;
 
 interface Share {
@@ -31,9 +38,16 @@ interface Share {
 interface ResultPageProps {
   fallback?: Record<string, unknown>;
   share?: Share;
+  related?: ArtistRef[];
 }
 
-const ResultContent = ({ artist }: { artist?: string[] }) => {
+const ResultContent = ({
+  artist,
+  related,
+}: {
+  artist?: string[];
+  related?: ArtistRef[];
+}) => {
   const { isLoading: isLoadingArtist } = useArtistData(
     artist?.[0],
     artist?.[1],
@@ -53,24 +67,33 @@ const ResultContent = ({ artist }: { artist?: string[] }) => {
       ) : (
         <Result artistQuery={artist} />
       )}
-      {!isLoading && <Footer className="text-white bg-black" />}
+      <div className="bg-black">
+        {related && (
+          <ArtistLinks
+            title="More setlists"
+            artists={related}
+            className="mx-auto max-w-2xl px-4 pt-10 sm:px-6"
+          />
+        )}
+        {!isLoading && <Footer className="text-white" />}
+      </div>
     </main>
   );
 };
 
-const ResultPage = ({ fallback, share }: ResultPageProps) => {
+const ResultPage = ({ fallback, share, related }: ResultPageProps) => {
   const router = useRouter();
   const artist = router.query.artist as string[] | undefined;
 
   return (
     <SWRConfig value={{ fallback: fallback ?? {} }}>
       <Head {...share} />
-      <ResultContent artist={artist} />
+      <ResultContent artist={artist} related={related} />
     </SWRConfig>
   );
 };
 
-// Pages render on first request and refresh hourly. Visitors navigating in
+// Pages render on first request and refresh daily. Visitors navigating in
 // the app get the skeleton straight away; crawlers get the finished page, so
 // shared links carry the artist's own title and image.
 export const getStaticPaths: GetStaticPaths = async () => ({
@@ -94,6 +117,14 @@ export const getStaticProps: GetStaticProps<ResultPageProps> = async ({
     getArtistSetlistSummary(artistName, artistId),
   ]);
 
+  const hasNoSetlists =
+    setList.status === "fulfilled"
+      ? setList.value.totalSetLists === 0
+      : isArtistNotFound(setList.reason);
+  if (hasNoSetlists) {
+    return { notFound: true, revalidate: REVALIDATE_SECONDS };
+  }
+
   const fallback: Record<string, unknown> = {};
   if (artistData.status === "fulfilled") {
     fallback[artistDataKey(artistName, artistId) as string] = plain(
@@ -108,10 +139,11 @@ export const getStaticProps: GetStaticProps<ResultPageProps> = async ({
     artistData.status === "fulfilled" ? artistData.value.name : artistName;
   const summary = setList.status === "fulfilled" ? setList.value : undefined;
   const songs = summary ? typicalSetLength(summary) : 0;
-  const path = `/${[artistName, artistId]
-    .filter(Boolean)
-    .map((part) => encodeURIComponent(part as string))
-    .join("/")}`;
+  // /radiohead, /Radiohead and /Radiohead/<mbid> all show the same page, so
+  // they name one of them as the original.
+  const path = summary?.artist
+    ? artistPath(summary.artist.name, summary.artist.mbid)
+    : artistPath(artistName, artistId);
 
   const share: Share = {
     title: `${name} setlist: what to expect live | GigPlayList`,
@@ -133,7 +165,11 @@ export const getStaticProps: GetStaticProps<ResultPageProps> = async ({
     artistData.status === "fulfilled" && setList.status === "fulfilled";
 
   return {
-    props: { fallback, share },
+    props: {
+      fallback,
+      share,
+      related: relatedArtists(summary?.artist?.mbid ?? artistId),
+    },
     revalidate: complete ? REVALIDATE_SECONDS : RETRY_SECONDS,
   };
 };

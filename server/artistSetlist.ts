@@ -14,5 +14,12 @@ export const getArtistSetlistSummary = async (
   const tracks = await attachCoverOriginals(aggregated.tracks).catch(
     () => aggregated.tracks,
   );
-  return { ...aggregated, tracks };
+  const matched = setList.setlist[0]?.artist;
+  return {
+    ...aggregated,
+    tracks,
+    ...(matched?.mbid && {
+      artist: { name: matched.name, mbid: matched.mbid },
+    }),
+  };
 };

@@ -1,0 +1,280 @@
+[
+  { "name": "Coldplay", "mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234" },
+  { "name": "Pulp", "mbid": "76b2e842-5e85-4c97-ab62-d5bc315595b5" },
+  { "name": "Suede", "mbid": "a55c2f1b-3f3f-4d6a-aa30-5e186dbadce6" },
+  { "name": "Kasabian", "mbid": "69b39eab-6577-46a4-a9f5-817839092033" },
+  { "name": "Kaiser Chiefs", "mbid": "90218af4-4d58-4821-8d41-2ee295ebbe21" },
+  { "name": "Bloc Party", "mbid": "8c538f11-c141-4588-8ecb-931083524186" },
+  { "name": "The Libertines", "mbid": "82b304c0-7da4-45d3-896a-0767c7ae1141" },
+  { "name": "Snow Patrol", "mbid": "a66999a7-ae5c-460e-ba94-1a01143ae847" },
+  { "name": "The Cure", "mbid": "69ee3720-a7cb-4402-b48d-a02c366f2bcf" },
+  { "name": "Elbow", "mbid": "3cb3928a-526c-4a3d-93c5-53315fa9bde0" },
+  { "name": "Biffy Clyro", "mbid": "892500b7-09a6-4049-ba92-2d192dd70563" },
+  { "name": "Placebo", "mbid": "847e8284-8582-4b0e-9c26-b042a4f49e57" },
+  { "name": "Supergrass", "mbid": "6386ddff-0d13-4685-9f0a-a82bf022fb1c" },
+  { "name": "The Wombats", "mbid": "e105c272-b5d7-4135-82ef-d60bded54345" },
+  {
+    "name": "Two Door Cinema Club",
+    "mbid": "6f1de078-6684-4792-820d-2ffad64c15ed"
+  },
+  { "name": "Sam Fender", "mbid": "3478a5d1-bd96-4584-aa54-4d6e0a329658" },
+  { "name": "U2", "mbid": "a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432" },
+  { "name": "Fontaines D.C.", "mbid": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68" },
+  { "name": "IDLES", "mbid": "be465d4f-c28d-4ba1-94ab-ebaada7db8af" },
+  { "name": "Wet Leg", "mbid": "90744b3e-363a-458e-8da1-e3e392a489c4" },
+  { "name": "Inhaler", "mbid": "aed63829-e917-498b-bb7f-cf76459702dc" },
+  { "name": "YUNGBLUD", "mbid": "97529a9e-4b5a-4a9c-9c08-c42401d1c268" },
+  { "name": "Pearl Jam", "mbid": "83b9cbe7-9857-49e2-ab8e-b57b01038103" },
+  {
+    "name": "The Smashing Pumpkins",
+    "mbid": "ba0d6274-db14-4ef5-b28d-657ebde1a396"
+  },
+  { "name": "Muse", "mbid": "9c9f1380-2516-4fc9-a3e6-f9f61941d090" },
+  { "name": "Jack White", "mbid": "3ae2fb37-8a23-429d-9920-bac811c4fc22" },
+  { "name": "The Black Keys", "mbid": "d15721d8-56b4-453d-b506-fc915b14cba2" },
+  { "name": "Weezer", "mbid": "6fe07aa5-fec0-4eca-a456-f29bff451b04" },
+  { "name": "Pixies", "mbid": "b6b2bb8d-54a9-491f-9607-7b546023b433" },
+  { "name": "Interpol", "mbid": "b23e8a63-8f47-4882-b55b-df2c92ef400e" },
+  { "name": "The National", "mbid": "664c3e0e-42d8-48c1-b209-1efca19c0325" },
+  { "name": "Wilco", "mbid": "9e53f84d-ef44-4c16-9677-5fd4d78cbd7d" },
+  { "name": "The Killers", "mbid": "95e1ead9-4d31-4808-a7ac-32c3614c116b" },
+  {
+    "name": "My Morning Jacket",
+    "mbid": "ea5883b7-68ce-48b3-b115-61746ea53b8c"
+  },
+  {
+    "name": "Death Cab for Cutie",
+    "mbid": "0039c7ae-e1a7-4a7d-9b49-0cbc716821a6"
+  },
+  { "name": "Phoenix", "mbid": "8d455809-96b3-4bb6-8829-ea4beb580d35" },
+  { "name": "LCD Soundsystem", "mbid": "2aaf7396-6ab8-40f3-9776-a41c42c8e26b" },
+  {
+    "name": "Cage the Elephant",
+    "mbid": "b41b38d4-ef3e-4f37-8c75-cfe9af999696"
+  },
+  { "name": "Alabama Shakes", "mbid": "40419b33-18e9-4d5a-a674-30b4bb14bac2" },
+  { "name": "The Lumineers", "mbid": "bfcb6630-9b31-4e63-b11f-7b0363be72b5" },
+  { "name": "Foo Fighters", "mbid": "67f66c07-6e61-4026-ade5-7e782fad3a5d" },
+  {
+    "name": "Of Monsters and Men",
+    "mbid": "9e103f85-7af7-41d7-b83b-49ba8f0c5abf"
+  },
+  { "name": "Turnstile", "mbid": "7b748dac-f5ce-45a7-9b95-c1d8b5b013ed" },
+  { "name": "Geese", "mbid": "e0c97a4d-c392-41a9-a374-57af3e3eeab3" },
+  { "name": "Big Thief", "mbid": "9f81247f-7f57-42f3-a8ba-75bef554e591" },
+  {
+    "name": "Japanese Breakfast",
+    "mbid": "8c529495-91f5-4e2f-b71b-adcb66878d04"
+  },
+  { "name": "Mitski", "mbid": "fa58cf24-0e44-421d-8519-8bf461dcfaa5" },
+  { "name": "Lucy Dacus", "mbid": "dbe7fdf7-81b2-418b-b3f6-81ae71532f40" },
+  {
+    "name": "Red Hot Chili Peppers",
+    "mbid": "8bfac288-ccc5-448d-9573-c33ea2aa5c30"
+  },
+  { "name": "Beach House", "mbid": "d5cc67b8-1cc4-453b-96e8-44487acdebea" },
+  { "name": "Mac DeMarco", "mbid": "f2492c31-54a8-4347-a1fc-f81f72873bbf" },
+  { "name": "Tame Impala", "mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d" },
+  {
+    "name": "King Gizzard & the Lizard Wizard",
+    "mbid": "f58384a4-2ad2-4f24-89c5-c7b74ae1cce7"
+  },
+  { "name": "Goose", "mbid": "b925a474-d245-4217-bc13-2e153d82bebb" },
+  {
+    "name": "Dave Matthews Band",
+    "mbid": "07e748f1-075e-428d-85dc-ce3be434e906"
+  },
+  { "name": "blink‐182", "mbid": "0743b15a-3c32-48c8-ad58-cb325350befa" },
+  { "name": "The Strokes", "mbid": "f181961b-20f7-459e-89de-920ef03c7ed0" },
+  { "name": "Fall Out Boy", "mbid": "516cef4d-0718-4007-9939-f9b38af3f784" },
+  { "name": "The Offspring", "mbid": "23a03e33-a603-404e-bcbf-2c00159d7067" },
+  { "name": "Simple Plan", "mbid": "b345af35-205e-4eca-8006-029e5c20127e" },
+  { "name": "Jimmy Eat World", "mbid": "bbc5b66b-d037-4f26-aecf-0b129e7f876a" },
+  { "name": "All Time Low", "mbid": "62162215-b023-4f0e-84bd-1e9412d5b32c" },
+  { "name": "Pierce the Veil", "mbid": "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d" },
+  { "name": "Rise Against", "mbid": "606bf117-494f-4864-891f-09d63ff6aa4b" },
+  {
+    "name": "Queens of the Stone Age",
+    "mbid": "7dc8f5bd-9d0b-4087-9f73-dc164950bbd8"
+  },
+  { "name": "Bad Religion", "mbid": "149e6720-4e4a-41a4-afca-6d29083fc091" },
+  { "name": "Pennywise", "mbid": "5c210861-2ce2-4be3-9307-bbcfc361cc01" },
+  { "name": "The Used", "mbid": "8262d8e4-9137-4bb3-a787-3caabbbc13e9" },
+  {
+    "name": "Taking Back Sunday",
+    "mbid": "350bce49-c21b-4137-b50a-0766ded07e4d"
+  },
+  { "name": "Imagine Dragons", "mbid": "012151a8-0f9a-44c9-997f-ebd68b5389f9" },
+  { "name": "Korn", "mbid": "ac865b2e-bba8-4f5a-8756-dd40d5e39f46" },
+  {
+    "name": "System of a Down",
+    "mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6"
+  },
+  { "name": "Green Day", "mbid": "084308bd-1654-436f-ba03-df6697104e19" },
+  { "name": "Tool", "mbid": "66fc5bf8-daa4-4241-b378-9bc9077939d2" },
+  { "name": "Judas Priest", "mbid": "6b335658-22c8-485d-93de-0bc29a1d0349" },
+  { "name": "Megadeth", "mbid": "a9044915-8be3-4c7e-b11f-9e2d2ea0a91e" },
+  { "name": "Slayer", "mbid": "bdacc37b-8633-4bf8-9dd5-4662ee651aec" },
+  { "name": "Pantera", "mbid": "541f16f5-ad7a-428e-af89-9fa1b16d3c9c" },
+  { "name": "Lamb of God", "mbid": "298909e4-ebcb-47b8-95e9-cc53b087fc65" },
+  { "name": "Mastodon", "mbid": "bc5e2ad6-0a4a-4d90-b911-e9a7e6861727" },
+  {
+    "name": "My Chemical Romance",
+    "mbid": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+  },
+  { "name": "Opeth", "mbid": "c14b4180-dc87-481e-b17a-64e4150f90f6" },
+  { "name": "Trivium", "mbid": "1f5ff245-2837-4d4a-a609-e93e544478c3" },
+  {
+    "name": "Bring Me the Horizon",
+    "mbid": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+  },
+  { "name": "Parkway Drive", "mbid": "a436dd02-0549-4c91-b608-df451217fdeb" },
+  { "name": "Architects", "mbid": "05dffdbe-dc6e-4c8d-a075-50a09c4cb45c" },
+  { "name": "Bad Omens", "mbid": "eecada09-acfc-472d-ae55-e9e5a43f12d8" },
+  { "name": "Knocked Loose", "mbid": "9ca10859-49e2-44e3-b3d6-04c535207bc2" },
+  { "name": "Metallica", "mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab" },
+  { "name": "Limp Bizkit", "mbid": "8f9d6bb2-dba4-4cca-9967-cc02b9f4820c" },
+  { "name": "Disturbed", "mbid": "4bb4e4e4-5f66-4509-98af-62dbb90c45c5" },
+  {
+    "name": "Three Days Grace",
+    "mbid": "fabb37f8-eb2a-4cc1-a72a-b56935bbb72d"
+  },
+  {
+    "name": "Breaking Benjamin",
+    "mbid": "854a1807-025b-42a8-ba8c-2a39717f1d25"
+  },
+  { "name": "Volbeat", "mbid": "4753fcb7-9270-493a-974d-8daca4e49125" },
+  { "name": "Sabaton", "mbid": "39a31de6-763d-48b6-a45c-f7cfad58ffd8" },
+  { "name": "Powerwolf", "mbid": "3ef77bdc-b1ce-4e44-aa4b-acfa763c5284" },
+  { "name": "Iron Maiden", "mbid": "ca891d65-d9b0-4258-89f7-e6ba29d83767" },
+  { "name": "In Flames", "mbid": "31745282-b1ea-4d62-939f-226b14d68e7c" },
+  {
+    "name": "Within Temptation",
+    "mbid": "eace2373-31c8-4aba-9a5c-7bce22dd140a"
+  },
+  { "name": "Epica", "mbid": "21985b14-1b0d-44fe-b357-310b29bba510" },
+  { "name": "Helloween", "mbid": "765774a0-2060-469b-8b7d-612eea48579b" },
+  { "name": "Kreator", "mbid": "39822e8d-f24e-4f07-b51b-28b22e59fbdb" },
+  { "name": "Testament", "mbid": "05106775-5d45-4131-aecc-1177f813ba11" },
+  { "name": "Cradle of Filth", "mbid": "7e26cbe1-b8f5-4215-af82-e43d5f8ff308" },
+  { "name": "Linkin Park", "mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419" },
+  { "name": "Behemoth", "mbid": "69632f9c-31eb-43d5-a864-e73ac72efc66" },
+  { "name": "Marilyn Manson", "mbid": "5dfdca28-9ddc-4853-933c-8bc97d87beec" },
+  { "name": "Rob Zombie", "mbid": "c995a379-60b9-404b-bd97-a7e2de0751d3" },
+  { "name": "Guns N’ Roses", "mbid": "eeb1195b-f213-4ce1-b28c-8565211f8e43" },
+  { "name": "Bryan Adams", "mbid": "4dbf5678-7a31-406a-abbe-232f8ac2cd63" },
+  { "name": "Bon Jovi", "mbid": "5dcdb5eb-cb72-4e6e-9e63-b7bace604965" },
+  { "name": "Def Leppard", "mbid": "7249b899-8db8-43e7-9e6e-22f1e736024e" },
+  { "name": "AC/DC", "mbid": "66c662b6-6e2f-4930-8610-912e24c63ed1" },
+  { "name": "Deep Purple", "mbid": "79491354-3d83-40e3-9d8e-7592d58d790a" },
+  { "name": "Mötley Crüe", "mbid": "26f07661-e115-471d-a930-206f5c89d17c" },
+  { "name": "Journey", "mbid": "abd506e1-6f2b-4d6f-b937-92c267f6f88b" },
+  { "name": "Toto", "mbid": "aab5c954-cabe-432e-899e-1c4f99757327" },
+  { "name": "Styx", "mbid": "835a6d9c-fea0-4a71-ae52-9c4da946433a" },
+  { "name": "ZZ Top", "mbid": "a81259a0-a2f5-464b-866e-71220f2739f1" },
+  { "name": "Neil Young", "mbid": "75167b8b-44e4-407b-9d35-effe87b223cf" },
+  {
+    "name": "Bruce Springsteen",
+    "mbid": "70248960-cb53-4ea4-943a-edb18f7d336f"
+  },
+  { "name": "Eric Clapton", "mbid": "618b6900-0618-4f1e-b835-bccb17f84294" },
+  { "name": "Roger Waters", "mbid": "0f50beab-d77d-4f0f-ac26-0b87d3e9b11b" },
+  { "name": "Sting", "mbid": "7944ed53-2a58-4035-9b93-140a71e41c34" },
+  { "name": "Billy Idol", "mbid": "47c8f88b-987a-4b64-9175-2b1b57809727" },
+  { "name": "Duran Duran", "mbid": "1a1cd7f3-e5df-4eca-bae2-2757c9e656b5" },
+  { "name": "New Order", "mbid": "f1106b17-dcbb-45f6-b938-199ccfab50cc" },
+  { "name": "Pet Shop Boys", "mbid": "be540c02-7898-4b79-9acc-c8122c7d9e83" },
+  { "name": "Paul McCartney", "mbid": "ba550d0e-adac-4864-b88b-407cab5e76af" },
+  {
+    "name": "Nick Cave & the Bad Seeds",
+    "mbid": "172e1f1a-504d-4488-b053-6344ba63e6d0"
+  },
+  { "name": "Iggy Pop", "mbid": "f37b3f31-b1f8-4b88-8cb5-b34f709b17d7" },
+  { "name": "Morrissey", "mbid": "013fa897-86db-41d3-8e9f-386c8a34f4e6" },
+  { "name": "Stevie Nicks", "mbid": "b7f2cca2-72c6-41fb-ae33-53370fc62fe7" },
+  { "name": "Rod Stewart", "mbid": "a35237a0-4f47-40a6-b6f3-1e786db23402" },
+  { "name": "Rush", "mbid": "534ee493-bfac-4575-a44a-0ae41e2c3fe4" },
+  { "name": "Counting Crows", "mbid": "a0327dc2-dc76-44d5-aec6-47cd2dff1469" },
+  { "name": "Bob Dylan", "mbid": "72c536dc-7137-4477-a521-567eeb840fa8" },
+  { "name": "Matchbox Twenty", "mbid": "75af9d25-cf32-49c0-9192-60bd8e9784e6" },
+  { "name": "Hozier", "mbid": "b4691384-50c3-4afd-9988-51d3ec5db65d" },
+  { "name": "Noah Kahan", "mbid": "a2a3f910-b188-43e7-81d0-f1ac2a2f3e12" },
+  { "name": "Olivia Rodrigo", "mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0" },
+  { "name": "Chappell Roan", "mbid": "56a55378-f155-48de-80a5-d80104221267" },
+  { "name": "Charli xcx", "mbid": "260b6184-8828-48eb-945c-bc4cb6fc34ca" },
+  { "name": "Lorde", "mbid": "8e494408-8620-4c6a-82c2-c2ca4a1e4f12" },
+  { "name": "Taylor Swift", "mbid": "20244d07-534f-4eff-b4d4-930878889970" },
+  { "name": "Katy Perry", "mbid": "122d63fc-8671-43e4-9752-34e846d62a9c" },
+  { "name": "P!nk", "mbid": "f4d5cc07-3bc9-4836-9b15-88a08359bc63" },
+  { "name": "Kylie Minogue", "mbid": "2fddb92d-24b2-46a5-bf28-3aed46f4684c" },
+  { "name": "Take That", "mbid": "24d2505b-388c-46cc-8a64-48223ea6d78d" },
+  { "name": "Sam Smith", "mbid": "5a85c140-dcf9-4dd2-b2c8-aff0471549f3" },
+  { "name": "Lewis Capaldi", "mbid": "526aab94-697f-44a9-b630-41d1c0505953" },
+  { "name": "Conan Gray", "mbid": "850a8b03-98a7-4fd3-afbd-5e5520b4ef5f" },
+  { "name": "Billie Eilish", "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533" },
+  { "name": "Gracie Abrams", "mbid": "f7441bc7-d7de-4813-a2fc-31a4033d396d" },
+  { "name": "Tate McRae", "mbid": "f9133869-f87c-459c-9aa7-2f176cda7e06" },
+  { "name": "Teddy Swims", "mbid": "35feae82-8b2c-4f8f-ae7a-af5662848947" },
+  { "name": "Maroon 5", "mbid": "0ab49580-c84f-44d4-875f-d83760ea2cfe" },
+  { "name": "OneRepublic", "mbid": "c33c2065-b1c3-4406-b066-d33a9e2ea71a" },
+  { "name": "Backstreet Boys", "mbid": "2f569e60-0a1b-4fb9-95a4-3dc1525d1aad" },
+  { "name": "Halsey", "mbid": "3377f3bb-60fc-4403-aea9-7e800612e060" },
+  { "name": "Lady Gaga", "mbid": "650e7db6-b795-4eb5-a702-5ea2fc46c848" },
+  {
+    "name": "Melanie Martinez",
+    "mbid": "0df563ec-1a79-486e-a46d-5b9862a40311"
+  },
+  { "name": "Doja Cat", "mbid": "5df62a88-cac9-490a-b62c-c7c88f4020f4" },
+  { "name": "ROSALÍA", "mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11" },
+  { "name": "Shakira", "mbid": "bf24ca37-25f4-4e34-9aec-460b94364cfc" },
+  { "name": "KAROL G", "mbid": "de22adae-f8ac-414f-b653-b0162611bd60" },
+  { "name": "RAYE", "mbid": "8be564c3-dfba-440b-af8c-4ffbceeef45e" },
+  { "name": "Olivia Dean", "mbid": "15e0d608-0869-429b-898d-3d8db3ecedd5" },
+  { "name": "Ed Sheeran", "mbid": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6" },
+  { "name": "Jorja Smith", "mbid": "d62614aa-ef2c-44cd-8a7b-91292755a1d0" },
+  { "name": "Halestorm", "mbid": "eaed2193-e026-493b-ac57-113360407b06" },
+  {
+    "name": "Alanis Morissette",
+    "mbid": "4bdcee62-4902-4773-8cd1-e252e2e31225"
+  },
+  {
+    "name": "Tyler, The Creator",
+    "mbid": "f6beac20-5dfe-4d1f-ae02-0b0a740aafd6"
+  },
+  { "name": "Travis Scott", "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6" },
+  { "name": "Post Malone", "mbid": "b1e26560-60e5-4236-bbdb-9aa5a8d5ee19" },
+  { "name": "Wu‐Tang Clan", "mbid": "0febdcf7-4e1f-4661-9493-b40427de2c13" },
+  { "name": "Harry Styles", "mbid": "7eb1ce54-a355-41f9-8d68-e018b096d427" },
+  { "name": "Nas", "mbid": "cfbc0924-0035-4d6c-8197-f024653af823" },
+  { "name": "Cypress Hill", "mbid": "51508c1f-8d07-4a00-9cf1-26c570fe7b78" },
+  { "name": "Massive Attack", "mbid": "10adbe5e-a2c0-4bf3-8249-2b4cbf6e6ca8" },
+  { "name": "The Prodigy", "mbid": "4a4ee089-93b1-4470-af9a-6ff575d32704" },
+  { "name": "Underworld", "mbid": "ba2f4f3b-0293-4bc8-bb94-2f73b5207343" },
+  { "name": "Jamiroquai", "mbid": "f4857fb9-e255-4dc6-bd01-e4ca7cc68544" },
+  { "name": "KNEECAP", "mbid": "6ac275dd-eb37-42cf-9a60-6b147320c7be" },
+  {
+    "name": "Sabrina Carpenter",
+    "mbid": "1882fe91-cdd9-49c9-9956-8e06a3810bd4"
+  },
+  { "name": "Little Simz", "mbid": "3cdb40fe-a63e-4bb9-b40d-17cda5f50979" },
+  { "name": "Chris Stapleton", "mbid": "71d58182-aa37-4c04-b21a-efe46ea0f221" },
+  { "name": "Zach Bryan", "mbid": "51e90731-08c0-4f60-89b6-5b78e5844de8" },
+  { "name": "Tyler Childers", "mbid": "9947e874-ddd0-4e1a-b0d4-a76f6532fe45" },
+  { "name": "Luke Combs", "mbid": "c20ee61f-071f-4e65-9c81-45ee931a54ce" },
+  { "name": "Kacey Musgraves", "mbid": "d1393ecb-431b-4fde-a6ea-d769f2f040cb" },
+  {
+    "name": "Sturgill Simpson",
+    "mbid": "f6e61750-a6b7-4d88-979b-052345cd0e4a"
+  },
+  { "name": "The Weeknd", "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9" },
+  { "name": "Billy Strings", "mbid": "640db492-34c4-47df-be14-96e2cd4b9fe4" },
+  { "name": "Willie Nelson", "mbid": "668fd73c-bf54-4310-a139-305517f05311" },
+  {
+    "name": "Ludovico Einaudi",
+    "mbid": "fa34b363-79df-434f-a5b8-be4e6898543f"
+  },
+  { "name": "Jovanotti", "mbid": "373b3663-ecc3-40c4-9241-838ae8ca34d0" },
+  { "name": "Ligabue", "mbid": "d5b0dc28-2f22-4f7d-adfb-ebbc30fa6d48" },
+  { "name": "Subsonica", "mbid": "acb79377-b47c-471e-a837-5b9f2d271e7e" },
+  { "name": "Afterhours", "mbid": "70a709a1-8083-44c4-b61f-f7d10e1004d9" }
+]
